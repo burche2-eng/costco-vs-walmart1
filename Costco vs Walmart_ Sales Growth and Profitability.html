@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Costco vs Walmart: Sales Growth and Profitability, FY2021–FY2025</title>
+<style>
+:root{--bg:#fafaf7;--card:#fff;--tx:#1d1d1b;--mut:#5f5e5a;--bd:#dedcd4;--l:#c8102e;--m:#1f6fb5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--card:#201f1d;--tx:#eeece6;--mut:#a9a79f;--bd:#3a3935;--l:#ff6b7f;--m:#6fb2f0;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#161615;--card:#201f1d;--tx:#eeece6;--mut:#a9a79f;--bd:#3a3935;--l:#ff6b7f;--m:#6fb2f0;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:900px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.6rem;margin:.2em 0}h2{font-size:1.15rem;margin:1.6em 0 .4em}
+.sub{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:14px;margin:12px 0}
+.cap{color:var(--mut);font-size:.88rem;margin:8px 0 0}
+.box{position:relative;height:300px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.kpi div{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px 12px}
+.kpi b{font-size:1.35rem;display:block}
+.sc{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{border-bottom:1px solid var(--bd);padding:6px 8px;text-align:right}th:first-child,td:first-child{text-align:left}
+.l{color:var(--l)}.m{color:var(--m)}
+</style>
+</head>
+<body>
+<main>
+<h1>Costco vs Walmart: Sales Growth and Profitability, FY2021–FY2025</h1>
+<p class="sub">MGTS103 group project · Question: <b>Which of the two biggest US-based big-box retailers has grown sales and turned them into profit more effectively over the last five fiscal years?</b></p>
+
+<div class="kpi">
+<div><span class="sub">Sales growth, FY21→FY25</span><b><span class="l">Costco +40.5%</span></b><b><span class="m">Walmart +21.8%</span></b></div>
+<div><span class="sub">Net income growth, FY21→FY25</span><b><span class="l">Costco +61.7%</span></b><b><span class="m">Walmart +43.9%</span></b></div>
+<div><span class="sub">Net margin FY25</span><b><span class="l">Costco 2.94%</span></b><b><span class="m">Walmart 2.85%</span></b></div>
+</div>
+
+<h2>1. Sales (revenue)</h2>
+<div class="card"><div class="box"><canvas id="c1" role="img" aria-label="Bar chart of annual sales for Costco and Walmart"></canvas></div>
+<p class="cap">Walmart is about 2.5× Costco’s size, so raw sales say little about performance. Bar axes start at 0. Sources are listed in section 5.</p></div>
+
+<div class="card"><div class="box"><canvas id="c2" role="img" aria-label="Line chart of sales indexed to FY2021 equals 100"></canvas></div>
+<p class="cap">Fair comparison: sales indexed to FY2021 = 100. Costco reached about 140; Walmart about 122. Costco grew sales roughly twice as fast. The y-axis starts at 95.</p></div>
+
+<h2>2. Profit</h2>
+<div class="card"><div class="box"><canvas id="c3" role="img" aria-label="Line chart of net profit margin percent"></canvas></div>
+<p class="cap">Net margin = net income attributable to the company ÷ total revenue. Costco’s margin rose from 2.56% to 2.94%. Walmart’s dipped to 1.91% in FY2023 and recovered to 2.85%. Margins are thin for both, so small differences matter. The y-axis starts at 1.5%; read the values, not the line heights.</p></div>
+
+<div class="card"><div class="box"><canvas id="c4" role="img" aria-label="Bar chart of net income"></canvas></div>
+<p class="cap">Net income (US$ millions). Walmart earns more in dollars (about 2.4× Costco in FY2025) because it is larger.</p></div>
+
+<h2>3. Data table</h2>
+<div class="card sc"><table id="tbl"></table>
+<p class="cap">Sales and net income in US$ millions. n = 5 fiscal years × 2 companies. Net margin and growth calculated by us from these figures.</p></div>
+
+<h2>4. Interpretation and recommendation</h2>
+<div class="card">
+<p><b>What the evidence shows.</b> Costco’s sales grew 40.5% (US$195.9B to US$275.2B) versus 21.8% for Walmart (US$559.2B to US$681.0B). Costco’s net income grew 61.7% (US$5.0B to US$8.1B) versus 43.9% for Walmart (US$13.5B to US$19.4B). Costco’s margin was higher in every year, though the gap in FY2025 is small (2.94% vs 2.85%).</p>
+<p><b>Recommendation.</b> Based on this data, Costco has been the stronger performer on growth and on converting sales into profit, so it is the better choice for someone judging the trend. Walmart’s advantage is scale and dollar profit. Its margin recovery in FY2024–25 suggests the gap may keep closing, so check FY2026 results before relying on this.</p>
+</div>
+
+<h2>5. Data, method and limitations</h2>
+<div class="card">
+<ul>
+<li><b>Sources (all public):</b> <a href="https://stockanalysis.com/stocks/cost/financials/income-statement/">Costco income statement (StockAnalysis)</a>; <a href="https://www.macrotrends.net/stocks/charts/COST/costco/revenue">Costco revenue (Macrotrends)</a>; <a href="https://ae.marketscreener.com/quote/stock/COSTCO-WHOLESALE-CORPORAT-4866/finances-income-statement/">Costco income statement (MarketScreener)</a>; <a href="https://www.stockopedia.com/share-prices/walmart-NYQ:WMT/income-statement">Walmart income statement (Stockopedia)</a>; <a href="https://stockanalysis.com/quote/etr/WMT/financials">Walmart financials (StockAnalysis)</a>; <a href="https://ae.marketscreener.com/quote/stock/WALMART-INC-4841/finances-income-statement/">Walmart income statement (MarketScreener)</a>. Also the Costco 2025 and Walmart 2023–2025 annual reports listed in the requirements document.</li>
+<li><b>Variables and units:</b> total revenue and net income attributable to the company (after minority interest), US$ millions. Net margin and growth are calculated.</li>
+<li><b>Period and sample:</b> FY2021–FY2025 using each company’s own fiscal-year names, n = 10 company-years.</li>
+<li><b>Cleaning:</b> No blanks or duplicates. Both companies report in US dollars. We use net income after minority interest for both (Walmart’s consolidated net income is higher), and the same figures matched across at least two sources.</li>
+<li><b>Limitations:</b> (1) Only five years and two companies. (2) Fiscal years end at different times (Costco around Aug/Sept; Walmart Jan 31), so Walmart’s FY2025 ended about seven months before Costco’s. (3) Costco FY2023 had 53 weeks. (4) Different business models: Costco earns much of its profit from membership fees, Walmart does not. (5) Walmart’s FY2023 profit dip reflects one-time items we did not analyze. (6) Trends are not proof of cause; inflation lifts sales for both.</li>
+</ul>
+</div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+var Y=["FY2021","FY2022","FY2023","FY2024","FY2025"];
+var LS=[195929,226954,242290,254453,275235],MS=[559151,572754,611289,648125,680985];
+var LN=[5007,5844,6292,7367,8099],MN=[13510,13673,11680,15511,19436];
+var idx=function(a){return a.map(function(v){return +(v/a[0]*100).toFixed(1)})};
+var mar=function(n,s){return n.map(function(v,i){return +(v/s[i]*100).toFixed(2)})};
+var LM=mar(LN,LS),MM=mar(MN,MS);
+var t='<tr><th>Year</th><th class="l">Costco sales</th><th class="m">Walmart sales</th><th class="l">Costco NI</th><th class="m">Walmart NI</th><th class="l">Costco margin</th><th class="m">Walmart margin</th></tr>';
+Y.forEach(function(y,i){t+='<tr><td>'+y+'</td><td>'+LS[i].toLocaleString()+'</td><td>'+MS[i].toLocaleString()+'</td><td>'+LN[i].toLocaleString()+'</td><td>'+MN[i].toLocaleString()+'</td><td>'+LM[i]+'%</td><td>'+MM[i]+'%</td></tr>'});
+document.getElementById("tbl").innerHTML=t;
+try{
+var cs=getComputedStyle(document.documentElement);
+var tx=cs.getPropertyValue("--tx").trim(),bd=cs.getPropertyValue("--bd").trim(),cl=cs.getPropertyValue("--l").trim(),cm=cs.getPropertyValue("--m").trim();
+Chart.defaults.color=tx;Chart.defaults.borderColor=bd;Chart.defaults.maintainAspectRatio=false;
+function mk(id,type,title,ytitle,l,m,opt){
+ new Chart(document.getElementById(id),{type:type,data:{labels:Y,datasets:[
+ {label:"Costco",data:l,backgroundColor:cl,borderColor:cl},
+ {label:"Walmart",data:m,backgroundColor:cm,borderColor:cm}]},
+ options:{plugins:{title:{display:true,text:title},legend:{position:"bottom"}},
+ scales:{y:Object.assign({title:{display:true,text:ytitle}},opt||{}),x:{title:{display:true,text:"Fiscal year"}}}}});
+}
+mk("c1","bar","Annual sales, FY2021–FY2025","Sales (US$ millions)",LS,MS,{beginAtZero:true});
+mk("c2","line","Sales indexed (FY2021 = 100)","Index",idx(LS),idx(MS),{min:95});
+mk("c3","line","Net profit margin","Net earnings ÷ sales (%)",LM,MM,{min:1.5});
+mk("c4","bar","Net earnings to common shareholders","Net earnings (US$ millions)",LN,MN,{beginAtZero:true});
+}catch(e){console.error(e)}
+</script>
+</body>
+</html>
